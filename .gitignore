@@ -1,0 +1,33 @@
+# Large point cloud / mesh files
+*.ply
+*.ply.vis
+
+# Videos
+*.mp4
+
+# COLMAP database
+*.db
+
+# Input images (too large)
+Ignatius/Ignatius/
+Ignatius/dense/0/images/
+
+# COLMAP dense output (large)
+Ignatius/dense/0/stereo/
+Ignatius/dense/0/fused.ply
+Ignatius/dense/0/fused.ply.vis
+Ignatius/dense/0/meshed-*.ply
+
+# COLMAP binary reconstruction
+sol/0/images.bin
+sol/0/points3D.bin
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
